@@ -1,1 +1,0 @@
-var e=JSON.parse(`{"skin":{"id":"rook-classic","rig":"rook","name":"Rook","portrait":"portrait.svg","icon":"icon.svg"},"parts":{},"anims":{}}`);export{e as default};
